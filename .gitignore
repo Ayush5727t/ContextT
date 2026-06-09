@@ -1,0 +1,5 @@
+node_modules/
+skill_storage/
+skills_database.json
+AGENTS.md
+.opencode/
